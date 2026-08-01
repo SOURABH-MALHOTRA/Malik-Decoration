@@ -17,7 +17,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
 
           {/* Brand */}
-          <div className="sm:col-span-2 lg:col-span-1">
+          <div className="sm:col-span-2 lg:col-span-1 -mt-3">
 
             <img
               src={logo}
@@ -66,7 +66,7 @@ export default function Footer() {
                 />
 
                 <a
-                  href="mailto:info@malikdecoration.com"
+                  href="mailto:info@malikdecoration.in"
                   className="text-sm text-gray-600 hover:text-[#4a3728]"
                 >
                   info@malikdecoration.in
@@ -82,7 +82,7 @@ export default function Footer() {
           <div>
 
             <h3 className="text-[#4a3728] font-bold uppercase tracking-wider text-sm mb-5">
-              Company
+              Quick Links
             </h3>
 
             <ul className="space-y-3">
