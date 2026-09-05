@@ -99,7 +99,7 @@ export default function Contact() {
             },
             {
               title: "Email Us",
-              text: "info@malikdecoration.in",
+              text: "info@malikdecoration.com",
             },
           ].map((item, i) => (
             <div

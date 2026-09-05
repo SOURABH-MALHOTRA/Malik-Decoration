@@ -66,10 +66,10 @@ export default function Footer() {
                 />
 
                 <a
-                  href="mailto:info@malikdecoration.in"
+                  href="mailto:info@malikdecoration.com"
                   className="text-sm text-gray-600 hover:text-[#4a3728]"
                 >
-                  info@malikdecoration.in
+                  info@malikdecoration.com
                 </a>
               </div>
 
