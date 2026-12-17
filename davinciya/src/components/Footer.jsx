@@ -22,7 +22,7 @@ export default function Footer() {
             <img
               src={logo}
               alt="Malik Decoration"
-              className="h-20 w-auto object-contain mb-6"
+              className="h-20 w-auto object-contain mb-6 mx-auto sm:mx-0"
             />
 
             <div className="space-y-5">
